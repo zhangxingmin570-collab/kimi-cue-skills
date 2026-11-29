@@ -1,0 +1,36 @@
+{
+  "article": {
+    "url": "",
+    "title": "",
+    "published_at": "",
+    "checked_at": "",
+    "full_text": ""
+  },
+  "claims": [
+    {
+      "id": "claim-01",
+      "quote": "",
+      "location": "",
+      "context": "",
+      "proposition": "",
+      "kind": "numeric",
+      "scope": {
+        "subject": "",
+        "time": "",
+        "geography": "",
+        "unit": "",
+        "statistic": "",
+        "conditions": ""
+      },
+      "evidence": [],
+      "assessment": {
+        "verdict": "unverified",
+        "reason": "",
+        "evidence_ids": [],
+        "comparison_note": "",
+        "correction": "",
+        "uncertainties": []
+      }
+    }
+  ]
+}

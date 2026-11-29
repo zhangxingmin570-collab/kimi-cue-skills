@@ -1,0 +1,21 @@
+{
+  "metric_kind": "revenue",
+  "context": {
+    "period": "2026-09",
+    "comparison": "actual versus budget for same month",
+    "currency": "CNY",
+    "amount_unit": "yuan",
+    "quantity_unit": "comparable units",
+    "basis": "same net price basis, excluding tax; no discounts or returns",
+    "source": "synthetic regression example; not company data"
+  },
+  "baseline": [
+    {"id": "A", "quantity": "600", "price": "100"},
+    {"id": "B", "quantity": "400", "price": "200"}
+  ],
+  "actual": [
+    {"id": "A", "quantity": "600", "price": "90"},
+    {"id": "B", "quantity": "600", "price": "220"}
+  ],
+  "reported_totals": {"baseline": "140000", "actual": "186000"}
+}

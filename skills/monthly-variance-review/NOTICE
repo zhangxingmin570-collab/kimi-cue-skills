@@ -1,0 +1,5 @@
+Personal adaptation of Anthropic knowledge-work-plugins/finance/skills/variance-analysis.
+Source: https://github.com/anthropics/knowledge-work-plugins/blob/2d6f7e22dd25593f0f748010430ef86f19659735/finance/skills/variance-analysis/SKILL.md
+Upstream SKILL.md SHA-256: 467db7de3fb118550d013409254e2d4a9f87385a661e154655bf3431919b0ba1
+Licensed under Apache License 2.0; see LICENSE.
+Modified 2026-09-27: renamed for monthly management-review scope; corrected volume/mix/price and FTE/pay decomposition, rate-vs-amount and denominator handling; added explicit reconciliation, exact-arithmetic helper and regression tests. Other workflow structure retained. Not an upstream or official Manus release.

@@ -1,0 +1,38 @@
+{
+ "project": "某品牌企业宣传片",
+ "version": "v1.0",
+ "film": "/home/ubuntu/项目/delivery/某品牌_企业宣传片_16x9_90s_20261201_v1.0/某品牌_企业宣传片_16x9_90s_20261201_v1.0.mp4",
+ "subtitles": "/home/ubuntu/项目/delivery/某品牌_企业宣传片_16x9_90s_20261201_v1.0/某品牌_企业宣传片_16x9_20261201_v1.0.srt",
+ "spec": {"width": 1920, "height": 1080, "fps": 24, "duration": [85, 95], "lufs": -16.0, "lufs_tol": 1.0, "true_peak_max": -1.0,
+          "gop_max_s": 2.5, "level_max": 41, "safe_margin": 0.05, "min_text_px": 22, "audio_sr": 48000, "audio_ch": 2},
+ "labels": {"visible_required": true, "visible_text": ["AI生成", "人工智能生成"], "metadata_required": true,
+            "note": "默认按 GB 45438-2025 加片头显式标识；客户明确要求去掉时改 false，并在交接文档写明平台声明义务"},
+ "text_rules": {
+   "banned": [],
+   "avoid": [{"word": "平台", "allow": ["合作平台", "多平台"], "why": "自称统一为“公司”", "level": "P2", "fix": "改为“公司”"}],
+   "required_screen": [{"text": "战略合作伙伴", "min_frames": 4, "level": "P1"}],
+   "required_spoken": [{"text": "官方授权", "aliases": ["ASR 常见同音写法"], "min_ratio": 0.8, "level": "P1"}],
+   "typo_map": {"错写": "正写"}
+ },
+ "cta": {"keywords": ["商务合作", "138 0000 0000"], "min_hold_s": 5.0},
+ "allow": {"black": [[0, 1.5]], "freeze": [[84.0, 90.0]], "silence": [[0, 1.0]]},
+ "ocr": {"step": 0.5, "workers": 3, "ignore_text": ["^(?i:brand ?en)$"]},
+ "frames": {"fps": 6},
+ "faces": {"refs": {"主角": "/home/ubuntu/项目/prod/chars/C1.png"}, "expect": {"主角": ["S01", "S04"]},
+           "threshold": 0.363, "step": 0.5, "min_face": 90},
+ "audio": {"stems": {"vo": "/home/ubuntu/项目/qc/stems/stem_vo.wav",
+                     "bg": ["/home/ubuntu/项目/qc/stems/stem_music.wav", "/home/ubuntu/项目/qc/stems/stem_sfx.wav"],
+                     "music": "/home/ubuntu/项目/qc/stems/stem_music.wav"},
+           "music_raw": "/home/ubuntu/项目/prod/edit/music_edit.wav",
+           "vo_lines": [{"id": "S01", "start": 2.4, "dur": 3.8}],
+           "music_splices": [31.2]},
+ "vlm": {"context": "某品牌企业宣传片；片中人物均为虚构形象；旁白为画外音，无人物对白"},
+ "review": {"next_version": "v1.1",
+            "focus": [["0:00–0:06", "开场带入是否成立"]],
+            "dims": [["时长与用途", "90秒，官网与招商会主版本"]],
+            "reminder": "发布提醒：……"},
+ "shots": [
+  {"id": "S01", "start": 0.0, "dur": 6.0, "desc": "画面内容", "vo": "旁白", "focus": "建议重点看"},
+  {"id": "S02", "start": 6.0, "dur": 5.0, "desc": "", "vo": "", "focus": ""}
+ ]
+}
